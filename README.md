@@ -2,7 +2,7 @@
 
 `Python Backend Developer`
 
-I've built services for **FinTech** and **CommTech** products. I also develop **AI** tools like [AI Support Desk](https://github.com/Win-freez/ai_support_desk), an async Python client that connects support software to language models.
+I've built services for **FinTech** and **CommTech** products. I also build **AI agents and agentic workflows**.
 
 ### General hard skills
 
